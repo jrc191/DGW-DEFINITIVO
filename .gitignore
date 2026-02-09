@@ -1,0 +1,55 @@
+# ----------------------------------------------------------------------------
+# UNITY CORE (Sección 2.2.2 Arquitectura Técnica)
+# ----------------------------------------------------------------------------
+# Contiene versiones importadas de assets específicas de cada PC.
+/[Ll]ibrary/
+
+# Archivos temporales de compilación y buffers
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+
+# Preferencias de ventana y layout del usuario (no deben compartirse)
+/[Uu]ser[Ss]ettings/
+
+# Las compilaciones ejecutables deben generarse, no versionarse
+/[Bb]uild/
+/[Bb]uilds/
+
+# Datos de perfilado y capturas de memoria que pueden ser masivos
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# ----------------------------------------------------------------------------
+# IDE & SISTEMA OPERATIVO
+# ----------------------------------------------------------------------------
+# Archivos generados por Visual Studio / VS Code (Autogenerados)
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# Directorios de configuración de IDEs
+.vs/
+.vscode/
+.idea/
+
+# Sistema Operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ----------------------------------------------------------------------------
+# EXCEPCIONES IMPORTANTES
+# ----------------------------------------------------------------------------
+# Nunca ignorar los meta files, son vitales para las referencias de Unity
+!*.meta
